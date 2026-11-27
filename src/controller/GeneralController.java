@@ -46,31 +46,31 @@ public class GeneralController {
 
 			System.out.print("\tInforme a sigla da instituição (" + sigla + "): ");
 			temp = input.nextLine();
-			if (!temp.isEmpty() && !temp.isBlank()) {
+			if (!temp.isEmpty() && !temp.trim().isEmpty()) {
 				sigla = temp;
 			}
 
 			System.out.print("\tInforme o mês desejado (" + mes + "): ");
 			temp = input.nextLine();
-			if (!temp.isEmpty() && !temp.isBlank()) {
+			if (!temp.isEmpty() && !temp.trim().isEmpty()) {
 				mes = temp;
 			}
 
 			System.out.print("\tInforme o ano desejado (" + ano + "): ");
 			temp = input.nextLine();
-			if (!temp.isEmpty() && !temp.isBlank()) {
+			if (!temp.isEmpty() && !temp.trim().isEmpty()) {
 				ano = temp;
 			}
 
 			System.out.print("\tInforme o código SIAPECAD da unidade pagadora (" + uniPagadora + "): ");
 			temp = input.nextLine();
-			if (!temp.isEmpty() && !temp.isBlank()) {
+			if (!temp.isEmpty() && !temp.trim().isEmpty()) {
 				uniPagadora = temp;
 			}
 
 			System.out.print("\tInforme a UF da unidade pagadora (" + uf + "): ");
 			temp = input.nextLine();
-			if (!temp.isEmpty() && !temp.isBlank()) {
+			if (!temp.isEmpty() && !temp.trim().isEmpty()) {
 				uf = temp;
 			}
 
